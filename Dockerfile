@@ -1,0 +1,1 @@
+FROM ghcr.io/mojtabaattariofficial-ship-it/hospitality-platform-noor@sha256:05e402d12b9454646fd01979eba1c28f7fdebd0d1d2a155b16a6cc534831fb08
